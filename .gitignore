@@ -1,0 +1,17 @@
+# Downloaded / extracted datasets
+UCI_HAR_Dataset.zip
+uci_har_extracted/
+UCI HAR Dataset/
+
+# Earlier synthetic-data run (kept locally, not versioned)
+archive/
+
+# Optional local Keras checkpoints (keep the 7.79 KB .tflite model)
+*.keras
+
+# Python & Jupyter clutter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
